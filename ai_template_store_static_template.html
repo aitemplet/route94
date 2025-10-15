@@ -1,0 +1,209 @@
+<!--
+AI Template Store - Static Single-File Template
+Filename: AI-Template-Store-Static-Template.html
+
+HOW TO USE
+1. Open this file in a code editor and replace placeholders:
+   - SITE_TITLE: <title> and header h1
+   - LOGO: replace text or add an image in header
+   - PRODUCT IMAGES: replace `placeholder.jpg` with your images
+   - GUMROAD LINKS: update each product's data-gumroad attribute or anchor href
+2. To deploy on GitHub Pages:
+   - Create a new repo, add this file as index.html, push to main, enable Pages from repo settings.
+   - Your site will be at: https://USERNAME.github.io/REPO_NAME/
+3. To deploy on Netlify/Vercel:
+   - Drag & drop the project folder or connect your GitHub repo.
+
+FILES: single-file HTML (includes CSS & JS inline) — edit directly.
+
+NOTES:
+- This template uses simple responsive CSS and no build tools.
+- Replace `YOUR_GUMROAD_LINK` with your real Gumroad product URLs.
+- For SEO: edit <meta name="description"> and heading content.
+- For analytics: paste Google Analytics / Tag code into the <head>.
+
+License: You can use, modify, and publish this template freely.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Template Store</title>
+  <meta name="description" content="Buy AI templates, ChatGPT prompt packs, Midjourney prompts and Notion AI resources. Instant downloads via Gumroad.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f7fb;--card:#fff;--muted:#6b7280;--accent:#7B61FF;--dark:#111827}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; background:var(--bg); color:var(--dark);}
+    header{background:linear-gradient(90deg,#16161a, #1C1E26); color:#fff; padding:18px 20px; display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo h1{font-size:18px;margin:0}
+    nav a{color:rgba(255,255,255,0.85);text-decoration:none;margin-left:14px;font-size:14px}
+    .container{max-width:1100px;margin:28px auto;padding:0 20px}
+
+    .hero{display:flex;gap:24px;align-items:center;background:linear-gradient(180deg, rgba(123,97,255,0.12), transparent); padding:28px;border-radius:12px}
+    .hero .left{flex:1}
+    .hero h2{margin:0 0 12px;font-size:28px}
+    .hero p{margin:0 0 16px;color:var(--muted)}
+    .btn{display:inline-block;background:#fff;color:var(--accent);padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+
+    .collections{display:flex;gap:12px;margin-top:18px}
+    .col{background:var(--card);padding:14px;border-radius:10px;flex:1;box-shadow:0 6px 18px rgba(17,24,39,0.04)}
+    .col h4{margin:0 0 6px}
+    .col p{margin:0;color:var(--muted);font-size:14px}
+
+    .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:22px}
+    .product{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 8px 24px rgba(17,24,39,0.04);display:flex;flex-direction:column}
+    .product img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .p-body{padding:10px 0;flex:1}
+    .p-title{font-weight:700;margin:0 0 6px}
+    .p-desc{color:var(--muted);font-size:14px;margin:0 0 12px}
+    .p-foot{display:flex;gap:8px;align-items:center;justify-content:space-between}
+    .price{font-weight:700}
+    .buy{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none}
+
+    .testimonials{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .card{background:var(--card);padding:14px;border-radius:12px}
+
+    footer{padding:24px 20px;margin-top:28px;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:768px){.hero{flex-direction:column;align-items:flex-start}.testimonials{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <!-- Replace text with an <img> tag if you have a logo file -->
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+        <rect width="24" height="24" rx="6" fill="#7B61FF"/>
+        <path d="M7 12h10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <h1>AI Template Store</h1>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#resources">Resources</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="left">
+        <h2>Ready-to-use AI Templates & Prompt Packs for Creators</h2>
+        <p>Launch faster with ChatGPT, Midjourney & Notion templates. Instant downloads via Gumroad.</p>
+        <a class="btn" href="#shop">Explore Products</a>
+      </div>
+      <div class="right">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="hero" style="width:260px;border-radius:8px;object-fit:cover">
+      </div>
+    </section>
+
+    <div class="collections">
+      <div class="col">
+        <h4>ChatGPT Prompt Packs</h4>
+        <p>Copy, ads, scripts — tailored for marketers & founders.</p>
+      </div>
+      <div class="col">
+        <h4>Midjourney Prompts</h4>
+        <p>Branding, product renders, and visual concepts.</p>
+      </div>
+      <div class="col">
+        <h4>Notion AI Templates</h4>
+        <p>Workflows, planners, and business systems ready to use.</p>
+      </div>
+    </div>
+
+    <section id="shop" class="products">
+
+      <!-- Product Card: duplicate this block for each product and replace placeholders -->
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1604079626415-0b90c0d3f8e8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="ChatGPT Business Pack">
+        <div class="p-body">
+          <h3 class="p-title">The Ultimate ChatGPT Business Pack</h3>
+          <p class="p-desc">200+ high-converting prompts for marketing, sales & content — Notion + PDF included.</p>
+        </div>
+        <div class="p-foot">
+          <div class="price">$29</div>
+          <!-- Replace YOUR_GUMROAD_LINK with your Gumroad product URL -->
+          <a class="buy" href="https://gumroad.com/l/YOUR_GUMROAD_LINK" target="_blank" rel="noopener">Buy on Gumroad</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1581092334423-3ac5f6c34d0e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Midjourney Branding Kit">
+        <div class="p-body">
+          <h3 class="p-title">Midjourney Branding Kit</h3>
+          <p class="p-desc">Prompts & style presets for logos, ad visuals and brand assets.</p>
+        </div>
+        <div class="p-foot">
+          <div class="price">$19</div>
+          <a class="buy" href="https://gumroad.com/l/YOUR_GUMROAD_LINK" target="_blank" rel="noopener">Buy on Gumroad</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Notion AI Productivity Suite">
+        <div class="p-body">
+          <h3 class="p-title">Notion AI Productivity Suite</h3>
+          <p class="p-desc">Dashboards and automations to manage clients, tasks, and content pipelines.</p>
+        </div>
+        <div class="p-foot">
+          <div class="price">$25</div>
+          <a class="buy" href="https://gumroad.com/l/YOUR_GUMROAD_LINK" target="_blank" rel="noopener">Buy on Gumroad</a>
+        </div>
+      </article>
+
+      <!-- End product cards -->
+
+    </section>
+
+    <section class="testimonials">
+      <div class="card">
+        <strong>“These templates saved me 10+ hours/week.”</strong>
+        <p style="margin:8px 0 0;color:var(--muted)">— Aarav M., Copywriter</p>
+      </div>
+      <div class="card">
+        <strong>“Instantly usable and well-structured.”</strong>
+        <p style="margin:8px 0 0;color:var(--muted)">— Sofia R., Freelancer</p>
+      </div>
+    </section>
+
+    <section id="resources" style="margin-top:28px;">
+      <div class="card">
+        <h3 style="margin:0 0 8px">Free Starter Pack</h3>
+        <p style="margin:0 0 12px;color:var(--muted)">Get 10 free ChatGPT prompts. Enter your email to receive instant access.</p>
+        <!-- Basic email collection (replace action with your email provider form or ConvertKit/Klaviyo endpoint) -->
+        <form action="#" onsubmit="alert('Replace this with your email provider form action')">
+          <input type="email" placeholder="Your email" required style="padding:10px;border-radius:8px;border:1px solid #e6e6f0;width:60%;max-width:320px;margin-right:8px">
+          <button class="btn" type="submit">Get Free Pack</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:20px;">
+      <div class="card">
+        <h4 style="margin:0 0 8px">Contact</h4>
+        <p style="margin:0;color:var(--muted)">Email: hello@yourdomain.com</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> AI Template Store • Built with ❤️ • Instant downloads via Gumroad
+  </footer>
+
+  <script>
+    // Small JS helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Replace links in JS if you prefer storing Gumroad IDs here
+    // Example: document.querySelectorAll('.buy')[0].href = 'https://gumroad.com/l/yourcode';
+  </script>
+</body>
+</html>
